@@ -2,6 +2,8 @@
 
 # Merge Sort
 
+wasd Test
+
 ## Demo video/gif/screenshot of test
 
 ## Problem Breakdown & Computational Thinking
