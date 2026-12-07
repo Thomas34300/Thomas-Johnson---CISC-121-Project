@@ -1,6 +1,6 @@
 # Thomas-Johnson---CISC-121-Project
 
-# Algorithm Name
+# Merge Sort
 
 ## Demo video/gif/screenshot of test
 
