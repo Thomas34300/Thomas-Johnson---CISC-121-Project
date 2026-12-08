@@ -38,6 +38,9 @@ The application follows the subsequent algorithm:
 3. Processing: The program then uses merge sort to sort the shuttle stops in descending order in terms of busyness by splitting the array and comparing popularity counts.
 4. Visualization and Output: The appication then records the merge sort steps, then displays both the recorded steps, the stops in descending order, and the recommendation as to where the extra shuttle should be sent, which is/are the shuttle stop(s) with the largest amount of people.
 
+   <img width="361" height="1772" alt="Flowchart drawio" src="https://github.com/user-attachments/assets/7f5ae4fc-5ab6-4cb9-baa5-d680ead4865f" />
+
+
 # Steps to Run
 
 # Hugging Face Link
