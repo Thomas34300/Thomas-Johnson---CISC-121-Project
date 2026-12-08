@@ -16,6 +16,16 @@ Before the application can sort the shuttle stops, there are a few preconditions
 4. Valid Stop Count: There must be at least one stop inputted in order for the application to be able to sort it.
 5. Maximum Stop Count: The application only allows up to 100 shuttle stops in order to keep the data and visualization manageable.
 
+# What the User Sees
+
+When the user enters the data, they will see the following:
+
+1. The input: The user's input will be visible to them.
+2. Validation: The users input will be validated. If it is not valid, an error message will occur.
+3. Sorting Process: The user will be able to see the step by step process of the merge sort.
+4. Final Ranking: The user will then be given an output of the final, sorted ranking of the shuttle stops.
+5. Final Recommendation: The user will be given the final recommendation on where to send the shuttle. If there is a tie as to where the shuttle should be sent, all tied shuttle stops will be displayed.
+
 ## Demo screenshot of test
 
 The following screenshot displays how inputted data was ranked, the steps as to how it was ranked, along with the final recommendation as to where to send the extra shuttle.
