@@ -46,10 +46,11 @@ The application follows the subsequent algorithm:
 
 # Sources Cited
 
-####Built-in functions. Python documentation. (n.d.). https://docs.python.org/3/builtins/functions.html 
-####Fellows, C. E. (2025, May 1). Computational thinking: Building executive function skills for success. Computer Science Teachers Association. ####https://csteachers.org/computational-thinking-building-executive-function-skills-for-success/ 
-####GeeksforGeeks. (2026a, September 19). Python arrays. https://www.geeksforgeeks.org/python/python-arrays/ 
-####GeeksforGeeks. (2026b, October 16). Merge sort. https://www.geeksforgeeks.org/dsa/merge-sort/ 
-####Merge sort algorithm. Programiz. (n.d.-a). https://www.programiz.com/dsa/merge-sort 
-####Python Max() | programiz. Programiz. (n.d.-b). https://www.programiz.com/python-programming/methods/built-in/max 
-####Python tutorial. W3Schools. (n.d.). https://www.w3schools.com/python/default.asp 
+#### Built-in functions. Python documentation. (n.d.). https://docs.python.org/3/builtins/functions.html 
+#### Fellows, C. E. (2025, May 1). Computational thinking: Building executive function skills for success. Computer Science Teachers Association. 
+#### https://csteachers.org/computational-thinking-building-executive-function-skills-for-success/ 
+#### GeeksforGeeks. (2026a, September 19). Python arrays. https://www.geeksforgeeks.org/python/python-arrays/ 
+#### GeeksforGeeks. (2026b, October 16). Merge sort. https://www.geeksforgeeks.org/dsa/merge-sort/ 
+#### Merge sort algorithm. Programiz. (n.d.-a). https://www.programiz.com/dsa/merge-sort 
+#### Python Max() | programiz. Programiz. (n.d.-b). https://www.programiz.com/python-programming/methods/built-in/max 
+#### Python tutorial. W3Schools. (n.d.). https://www.w3schools.com/python/default.asp 
