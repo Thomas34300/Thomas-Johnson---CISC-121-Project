@@ -17,7 +17,11 @@ Merge Sort is a sorting algorithm that repeatedly halves itself until each subli
 
 ### Decomposition:
 
+The application utilizes decomposition by dividing the input into two separate parts: the stop name, and the number of people at the stop. It then splits the problem into smaller, more manageable parts. First, after collecting and splitting the input, it will validate the input to make sure it fits the formatting and the number is realistic. It then uses merge sort to sort the data in descending order, while recording the merging steps. Finally, it then displays the result as well as a recommendation as to what stop the extra shuttle should go to.
+
 ### Pattern Recognition:
+
+The technique I use to sort the shuttle stops, merge sort, utilizes a repeating pattern of dividing the list into two until each section only contains one stop. It then repeatedly compares the count of people at each stop and puts them back together in order. This process is repeated multiple times until the shuttle stops are ordered in descending order in terms of busyness. This process happens repeatedly, therefore is a pattern.
 
 ### Abstraction:
 
@@ -34,6 +38,7 @@ The application is set to only accept a maximum of 100 people per shuttle stop t
 # Sources Cited
 
 Built-in functions. Python documentation. (n.d.). https://docs.python.org/3/builtins/functions.html 
+Fellows, C. E. (2025, May 1). Computational thinking: Building executive function skills for success. Computer Science Teachers Association. https://csteachers.org/computational-thinking-building-executive-function-skills-for-success/ 
 GeeksforGeeks. (2026a, September 19). Python arrays. https://www.geeksforgeeks.org/python/python-arrays/ 
 GeeksforGeeks. (2026b, October 16). Merge sort. https://www.geeksforgeeks.org/dsa/merge-sort/ 
 Merge sort algorithm. Programiz. (n.d.-a). https://www.programiz.com/dsa/merge-sort 
