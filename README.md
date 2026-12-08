@@ -4,7 +4,7 @@
 
 Merge Sort is a sorting algorithm that repeatedly halves itself until each sublist contains one element. Then it merges those sublists together in sorted order.
 
-## Demo video/gif/screenshot of test
+## Demo screenshot of test
 
 <img width="1597" height="867" alt="image" src="https://github.com/user-attachments/assets/63ad8e54-9c98-43fd-978c-928e37aa73de" />
 
