@@ -15,15 +15,15 @@ Merge Sort is a sorting algorithm that repeatedly halves itself until each subli
 
 (You can add a flowchart and write the four pillars of computational thinking briefly in bullets)
 
-## Decomposition:
+### Decomposition:
 
-## Pattern Recognition:
+### Pattern Recognition:
 
-## Abstraction:
+### Abstraction:
 
 The application is set to only accept a maximum of 100 people per shuttle stop to keep the data manageable and easy to follow. The application focuses only on important data, such as the shuttle stop name, and a realistic number of people at the stop.
 
-## Algorithms:
+### Algorithms:
 
 # Steps to Run
 
