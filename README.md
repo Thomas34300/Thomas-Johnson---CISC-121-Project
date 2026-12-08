@@ -29,6 +29,13 @@ The application is set to only accept a maximum of 100 people per shuttle stop t
 
 ### Algorithms:
 
+The application follows the subsequent algorithm:
+
+1. The Input: The user enters their input, which is the shuttle stop name along with the amount of people currently at said shuttle stop.
+2. Validation: The data inputted is checked for correct format to make sure that the given number is valid.
+3. Processing: The program then uses merge sort to sort the shuttle stops in descending order in terms of busyness by splitting the array and comparing popularity counts.
+4. Visualization and Output: The appication then records the merge sort steps, then displays both the recorded steps, the stops in descending order, and the recommendation as to where the extra shuttle should be sent, which is/are the shuttle stop(s) with the largest amount of people.
+
 # Steps to Run
 
 # Hugging Face Link
