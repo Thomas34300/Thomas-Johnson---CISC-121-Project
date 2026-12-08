@@ -77,3 +77,4 @@ The application follows the subsequent algorithm:
 #### Merge sort algorithm. Programiz. (n.d.-a). https://www.programiz.com/dsa/merge-sort 
 #### Python Max() | programiz. Programiz. (n.d.-b). https://www.programiz.com/python-programming/methods/built-in/max 
 #### Python tutorial. W3Schools. (n.d.). https://www.w3schools.com/python/default.asp 
+#### Team, G. (n.d.). Quickstart. https://gradio.app/guides/quickstart 
