@@ -15,23 +15,23 @@ Merge Sort is a sorting algorithm that repeatedly halves itself until each subli
 
 (You can add a flowchart and write the four pillars of computational thinking briefly in bullets)
 
-# Decomposition:
+## Decomposition:
 
-# Pattern Recognition:
+## Pattern Recognition:
 
-# Abstraction:
+## Abstraction:
 
 The application is set to only accept a maximum of 100 people per shuttle stop to keep the data manageable and easy to follow. The application focuses only on important data, such as the shuttle stop name, and a realistic number of people at the stop.
 
-# Algorithms:
+## Algorithms:
 
-## Steps to Run
+# Steps to Run
 
-## Hugging Face Link
+# Hugging Face Link
 
-## Author & AI Acknowledgment
+# Author & AI Acknowledgment
 
-## Sources Cited
+# Sources Cited
 
 Built-in functions. Python documentation. (n.d.). https://docs.python.org/3/builtins/functions.html 
 GeeksforGeeks. (2026a, September 19). Python arrays. https://www.geeksforgeeks.org/python/python-arrays/ 
