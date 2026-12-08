@@ -4,7 +4,17 @@ The problem that I chose to solve is the "Shuttle Stop Crowd Ranking" problem. T
 
 # Merge Sort
 
-Merge Sort is a sorting algorithm that repeatedly halves itself until each sublist contains one element. Then it merges those sublists together in sorted order.
+Merge Sort is a sorting algorithm that repeatedly halves itself until each sublist contains one element. Then it merges those sublists together in sorted order. I chose this sorting technique for this problem because it has a time complexity of O(n log n), making it effecient for sorting larger lists of shuttle stops. In addition to this, merge sort allows the application to record and display the sorting process step by step.
+
+# Preconditions
+
+Before the application can sort the shuttle stops, there are a few preconditions that must be satisfied.
+
+1. Valid Stop Names: The stop names must be valid, meaning they cannot be empty.
+2. Valid Crowd Counts: The crowd count must be a non-negative number less than or equal to 100 people.
+3. Valid Input Format: The input format must be written in a way that the software understands. The format being: (Stop name), (Crowd Count)
+4. Valid Stop Count: There must be at least one stop inputted in order for the application to be able to sort it.
+5. Maximum Stop Count: The application only allows up to 100 shuttle stops in order to keep the data and visualization manageable.
 
 ## Demo screenshot of test
 
