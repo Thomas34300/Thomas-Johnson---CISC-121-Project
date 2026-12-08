@@ -8,7 +8,7 @@ Merge Sort is a sorting algorithm that repeatedly halves itself until each subli
 
 ## Demo screenshot of test
 
-<img width="1557" height="816" alt="image" src="https://github.com/user-attachments/assets/28804ccb-03ea-471d-876b-cda816660d0c" />
+<img width="1562" height="812" alt="image" src="https://github.com/user-attachments/assets/798ffb1f-182b-49f2-9240-6025403f3df4" />
 
 
 ## Problem Breakdown & Computational Thinking
