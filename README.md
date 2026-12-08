@@ -1,4 +1,4 @@
-# Thomas-Johnson --- CISC-121-Project --- Using Merge Sort for the Shuttle Stop Crowd Ranking Problem
+# Using Merge Sort for the Shuttle Stop Crowd Ranking Problem --- CISC-121-Project --- Thomas Johnson
 
 The problem that I chose to solve is the "Shuttle Stop Crowd Ranking" problem. This problem requires me to sort through a list of shuttle stops and order them in terms of business. I am then required to determine where to send an extra shuttle with this sorted data.
 
