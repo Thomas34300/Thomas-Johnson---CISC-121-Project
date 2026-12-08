@@ -8,6 +8,8 @@ Merge Sort is a sorting algorithm that repeatedly halves itself until each subli
 
 ## Demo screenshot of test
 
+The following screenshot displays how inputted data was ranked, the steps as to how it was ranked, along with the final recommendation as to where to send the extra shuttle.
+
 <img width="1562" height="812" alt="image" src="https://github.com/user-attachments/assets/798ffb1f-182b-49f2-9240-6025403f3df4" />
 
 
