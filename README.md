@@ -26,7 +26,7 @@ When the user enters the data, they will see the following:
 4. Final Ranking: The user will then be given an output of the final, sorted ranking of the shuttle stops.
 5. Final Recommendation: The user will be given the final recommendation on where to send the shuttle. If there is a tie as to where the shuttle should be sent, all tied shuttle stops will be displayed.
 
-## Demo screenshot of test
+## Demo Screenshot of Test
 
 The following screenshot displays how inputted data was ranked, the steps as to how it was ranked, along with the final recommendation as to where to send the extra shuttle.
 
