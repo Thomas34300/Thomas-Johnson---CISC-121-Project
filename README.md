@@ -108,7 +108,7 @@ The tests were a success, and all different scenarios worked as expected. The sc
 
 To run this application locally, the following is required: Python 3, Visual Studio Code (or equivalent), as well as the required Python packages listed in requirements.txt. Next, you must open the file in Visual Studio Code, then open the VS Terminal. After this, you must enter the following command to create a virtual environment: 
 
-python -m venv venv
+### python -m venv venv
 
 Then, the virtual envornment must be activated with the following command:
 
@@ -130,7 +130,7 @@ Then, you must open your browser and visit:
 
 The Render URL for the project is:
 
-
+### https://thomas-johnson-cisc-121-project.onrender.com
 
 
 # Sources Cited
