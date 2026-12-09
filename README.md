@@ -126,9 +126,9 @@ Then, you must open your browser and visit:
 
 ### http://localhost:7860
 
-### Render Link:
+### Running on Render:
 
-The Render URL for the project is:
+To run on Render, you must simply click the URL. The Render URL for the project is:
 
 ### https://thomas-johnson-cisc-121-project.onrender.com
 
