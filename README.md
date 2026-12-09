@@ -11,7 +11,7 @@ Merge Sort is a sorting algorithm that repeatedly halves itself until each subli
 Before the application can sort the shuttle stops, there are a few preconditions that must be satisfied.
 
 1. Valid Stop Names: The stop names must be valid, meaning they cannot be empty.
-2. Valid Crowd Counts: The crowd count must be a non-negative number less than or equal to 100 people.
+2. Valid Input Counts: The input count must be a non-negative number less than or equal to 100 people.
 3. Valid Input Format: The input format must be written in a way that the software understands. The format being: (Stop name), (Crowd Count)
 4. Valid Stop Count: There must be at least one stop inputted in order for the application to be able to sort it.
 5. Maximum Stop Count: The application only allows up to 100 shuttle stops in order to keep the data and visualization manageable.
