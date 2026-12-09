@@ -1,6 +1,6 @@
 # Using Merge Sort for the Shuttle Stop Crowd Ranking Problem --- CISC-121-Project --- Thomas Johnson
 
-The problem that I chose to solve is the "Shuttle Stop Crowd Ranking" problem. This problem requires me to sort through a list of shuttle stops and order them in terms of business. I am then required to determine where to send an extra shuttle with this sorted data, as well as displaying the steps on how the data was sorted.
+The problem that I chose to solve is the "Shuttle Stop Crowd Ranking" problem. This problem requires me to sort through a list of shuttle stops and order them in terms of crowd count. I am then required to determine where to send an extra shuttle with this sorted data, as well as displaying the steps on how the data was sorted.
 
 # Merge Sort
 
@@ -11,7 +11,7 @@ Merge Sort is a sorting algorithm that repeatedly halves itself until each subli
 Before the application can sort the shuttle stops, there are a few preconditions that must be satisfied.
 
 1. Valid Stop Names: The stop names must be valid, meaning they cannot be empty.
-2. Valid Input Counts: The input count must be a non-negative number.
+2. Valid Input Counts: The input count must be a non-negative whole number.
 3. Valid Input Format: The input format must be written in a way that the software understands. The format being: (Stop name), (Crowd Count)
 4. Valid Stop Count: There must be at least one stop inputted in order for the application to be able to sort it.
 5. Maximum Stop Count: The application only allows up to 100 shuttle stops in order to keep the data and visualization manageable.
@@ -66,37 +66,37 @@ The application follows the subsequent algorithm:
 
 <img width="1572" height="826" alt="image" src="https://github.com/user-attachments/assets/919ad5b5-b099-4b9a-ae98-6b7061011593" />
 
-This is the expected output.
+This is the expected output. The ordered list, the steps, and recommendation is outputted.
 
 ### Input With a Tie Output:
 
 <img width="1557" height="812" alt="image" src="https://github.com/user-attachments/assets/53c3c32a-6b8f-41db-b9ea-3ecf98fd2c94" />
 
-This is the expected output.
+This is the expected output. The ordered list, the steps, and the recommendation informing the user of multiple ties is outputted.
 
 ### No Input
 
 <img width="1566" height="821" alt="image" src="https://github.com/user-attachments/assets/4b110cb3-3c0e-4373-8bfa-793ca308052e" />
 
-This is the expected output.
+This is the expected output. Nothing is outputted.
 
 ### Erroneous Input (Shuttle Stop Name):
 
 <img width="1567" height="821" alt="image" src="https://github.com/user-attachments/assets/41d96d14-f8c4-45c1-bc75-47260bd90eea" />
 
-This is the expected output.
+This is the expected output. An error message is outputted informing the user of an invalid stop name.
 
 ### Erroneous Input (Shuttle Stop Business):
 
 <img width="1560" height="812" alt="image" src="https://github.com/user-attachments/assets/ef9d93c7-74ba-45fc-abd4-283d0aadb2b1" />
 
-This is the expected output.
+This is the expected output. An error message is outputted informing the user of and invalid crowd count.
 
 ### One Input:
 
 <img width="1565" height="817" alt="image" src="https://github.com/user-attachments/assets/89f1f23f-f1d0-48f9-90e4-6fc7e6f86553" />
 
-This is the expected output.
+This is the expected output. The input is the only element in the sorted list, there are no merge sort steps as it's unnecessary, and the shuttle is recommended to go to the single stop.
 
 ### Testing Verdict:
 
