@@ -130,6 +130,7 @@ To run on Render, you must simply click the URL. The Render URL for the project 
 
 ### https://thomas-johnson-cisc-121-project.onrender.com
 
+NOTE: The link may take a while to load, as it may take time for Render's servers to wake up.
 
 # Sources Cited
 
