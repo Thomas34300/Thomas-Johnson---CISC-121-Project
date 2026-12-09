@@ -47,7 +47,7 @@ The technique I use to sort the shuttle stops, merge sort, utilizes a repeating 
 
 ### Abstraction:
 
-The application is set to only accept a maximum of 100 people per shuttle stop to keep the data manageable and easy to follow. The application focuses only on important data, such as the shuttle stop name, and a realistic number of people at the stop.
+The application is set to only accept a maximum of 100 shuttle stops to keep the data manageable and easy to follow. The application focuses only on important data, such as the shuttle stop name, and a realistic number of people at the stop.
 
 ### Algorithms:
 
