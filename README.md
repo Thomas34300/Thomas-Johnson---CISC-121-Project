@@ -100,7 +100,7 @@ This is the expected output.
 
 ### Testing Verdict:
 
-The tests were a success, and all different scenarios worked as expected.
+The tests were a success, and all different scenarios worked as expected. The scenarios I tried are: Normal Input, Input With Expected Tie Output, No Input, Erroneous Input in terms of shuttle stop name, Erroneous Input in terms of shuttle stop busyness, and one input.
 
 # Steps to Run
 
