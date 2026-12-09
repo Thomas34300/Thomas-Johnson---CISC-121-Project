@@ -104,9 +104,34 @@ The tests were a success, and all different scenarios worked as expected. The sc
 
 # Steps to Run
 
-# Hugging Face Link
+### Running Locally:
 
-# Author & AI Acknowledgment
+To run this application locally, the following is required: Python 3, Visual Studio Code (or equivalent), as well as the required Python packages listed in requirements.txt. Next, you must open the file in Visual Studio Code, then open the VS Terminal. After this, you must enter the following command to create a virtual environment: 
+
+python -m venv venv
+
+Then, the virtual envornment must be activated with the following command:
+
+### venv\Scripts\Activate.ps1
+
+Then the required packages must be installed with the following command:
+
+### pip install -r requirements.txt
+
+Then to run the application the following command must be used:
+
+### python app.py
+
+Then, you must open your browser and visit: 
+
+### http://localhost:7860
+
+### Render Link:
+
+The Render URL for the project is:
+
+
+
 
 # Sources Cited
 
