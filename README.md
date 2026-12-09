@@ -35,8 +35,6 @@ The following screenshot displays how inputted data was ranked, the steps as to 
 
 ## Problem Breakdown & Computational Thinking
 
-(You can add a flowchart and write the four pillars of computational thinking briefly in bullets)
-
 ### Decomposition:
 
 The application utilizes decomposition by dividing the input into two separate parts: the stop name, and the number of people at the stop. It then splits the problem into smaller, more manageable parts. First, after collecting and splitting the input, it will validate the input to make sure it fits the formatting and the number is realistic. It then uses merge sort to sort the data in descending order, while recording the merging steps. Finally, it then displays the result as well as a recommendation as to what stop the extra shuttle should go to.
