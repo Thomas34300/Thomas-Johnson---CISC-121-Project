@@ -60,6 +60,43 @@ The application follows the subsequent algorithm:
 
    <img width="361" height="1772" alt="Flowchart drawio" src="https://github.com/user-attachments/assets/7f5ae4fc-5ab6-4cb9-baa5-d680ead4865f" />
 
+#Testing and Verification
+
+### Normal Input:
+
+<img width="1572" height="826" alt="image" src="https://github.com/user-attachments/assets/919ad5b5-b099-4b9a-ae98-6b7061011593" />
+
+This is the expected output.
+
+### Input With a Tie Output:
+
+<img width="1557" height="812" alt="image" src="https://github.com/user-attachments/assets/53c3c32a-6b8f-41db-b9ea-3ecf98fd2c94" />
+
+This is the expected output.
+
+### No Input
+
+<img width="1566" height="821" alt="image" src="https://github.com/user-attachments/assets/4b110cb3-3c0e-4373-8bfa-793ca308052e" />
+
+This is the expected output.
+
+### Erroneous Input (Shuttle Stop Name):
+
+<img width="1567" height="821" alt="image" src="https://github.com/user-attachments/assets/41d96d14-f8c4-45c1-bc75-47260bd90eea" />
+
+This is the expected output.
+
+### Erroneous Input (Shuttle Stop Business):
+
+<img width="1560" height="812" alt="image" src="https://github.com/user-attachments/assets/ef9d93c7-74ba-45fc-abd4-283d0aadb2b1" />
+
+This is the expected output.
+
+### One Input:
+
+<img width="1565" height="817" alt="image" src="https://github.com/user-attachments/assets/89f1f23f-f1d0-48f9-90e4-6fc7e6f86553" />
+
+This is the expected output.
 
 # Steps to Run
 
